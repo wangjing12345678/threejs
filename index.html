@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head lang="en">
+    <meta charset="utf-8"/>
+    <title>My first three.js app</title>
+    <style>
+        body {
+            margin: 0;
+        }
+    </style>
+    <!--<script src="./three.js-r148/build/three.js"></script>-->
+</head>
+<body>
+<!--这样做的目的是 自己练习的东西引入方式可能与真正开发vue等环境引入方式不同 这样映射可以做到练习的东西直接复制到开发环境就可以用不用再去更改引入方式-->
+<script type="importmap">
+    {
+    "imports":{
+    "three":"./three.js-r148/build/three.module.js",
+    "three/addons/":"./three.js-r148/examples/jsm/"
+    }
+    }
+
+
+
+
+
+</script>
+<!--<script>-->
+<!--// console.log(THREE.Scene)-->
+<!--</script>-->
+<script type="module">
+    // 现在浏览器支持es6方式引入
+    import * as THREE from 'three';
+    import {OrbitControls} from 'three/addons/controls/OrbitControls.js'
+
+
+</script>
+
+</body>
+</html>
